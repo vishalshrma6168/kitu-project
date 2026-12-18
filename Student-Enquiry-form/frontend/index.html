@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Enquiry Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Enquiry Form</h1>
+        <p>Please fill in your details below</p>
+
+        <form id="enquiryForm">
+
+            <label>Full Name *</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label>Mobile Number *</label>
+            <input type="tel" id="mobile" placeholder="Enter mobile number" pattern ="[0-9]{10}" maxlength="10" required>
+
+            <label>Email Address *</label>
+            <input type="email" id="email" placeholder="Enter your email"required>
+
+            <label>Address</label>
+            <textarea id="address" placeholder="Enter your address"></textarea>
+
+            <label>Select Course *</label>
+            <select id ="Course" required>
+                <option value="">Choose Course</option>
+                <option value="Web Development">Web Development</option>
+                <option value="Artifical Intelligence">Artificial Intelligence</option>
+                <option value="Phyton">Phython</option>
+                <option value="Data Science">Data Science</option>
+                <option value="Digital Marketing">Digital Marketing</option>
+            </select>
+
+                    <label>Qualification</label>
+               <select id="Qualification">
+                <option value="">Select Qualification</option>
+                <option value="10th">10th</option>
+                <option value="12th">12th</option>
+                <option value="Graduation">Graduation</option>
+                <option value="Other">Other</option>
+                </select>
+
+                <label>Your Message</label>
+                <textarea id="Message" placeholder="Write your message"></textarea>
+
+                <button type="submit">Submit Enquiry</button>
+
+                <p id="result"></p>
+
+                </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
